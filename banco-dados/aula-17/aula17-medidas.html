@@ -197,7 +197,7 @@ table.tab td.n{font-size:18px}
 
 <section class="bloco compacta slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">08 · A DEMONSTRAÇÃO</div><h2 class="bloco-title">As ordens de serviço, <em>com medidas</em></h2></div>
-<table class="tab"><tr><th>#</th><th>A medida</th><th>O que aparece</th></tr><tr><td class="n">1</td><td>Custo = SUM(ordens[custo_total])</td><td>R$ 494.606,50</td></tr><tr><td class="n">2</td><td>Ordens = COUNTROWS(ordens)</td><td>280</td></tr><tr><td class="n">3</td><td>Custo por ordem = DIVIDE([Custo], [Ordens])</td><td>R$ 1.766,45</td></tr><tr><td class="n">4</td><td>Custo por m² = DIVIDE([Custo], SUM(unidades[area_m2]))</td><td>total: R$ 26,45; UBS Centro: R$ 10,61, o número da Aula 12</td></tr><tr><td class="n">5</td><td>Alerta = IF([Custo por m²] > 30, "rever", "ok")</td><td>rever em cinco unidades</td></tr></table><p class="fonte">Valores simulados.</p>
+<table class="tab"><tr><th>#</th><th>A medida</th><th>O que aparece</th></tr><tr><td class="n">1</td><td>Custo = SUM(ordens[custo_total])</td><td>R$ 494.606,50</td></tr><tr><td class="n">2</td><td>Ordens = COUNTROWS(ordens)</td><td>280</td></tr><tr><td class="n">3</td><td>Custo por ordem = DIVIDE([Custo], [Ordens])</td><td>R$ 1.766,45</td></tr><tr><td class="n">4</td><td>Custo por m² = DIVIDE([Custo], SUM(unidades[area_m2]))</td><td>total: R$ 26,45; UBS Centro: R$ 10,61, o número da Aula 12</td></tr><tr><td class="n">5</td><td>Alerta = IF([Custo por m²] > 30, "rever", "ok")</td><td>rever em cinco unidades</td></tr><tr><td class="n">6</td><td>Ordens por unidade = DIVIDE([Ordens], COUNTROWS(unidades))</td><td>total: 21,5; as 13 unidades contam, mesmo a que não teve ordem</td></tr></table><p class="fonte">Valores simulados.</p>
   </div>
 </section>
 
@@ -209,7 +209,7 @@ table.tab td.n{font-size:18px}
 
 <section class="bloco slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">10 · ATÉ SEGUNDA-FEIRA</div><h2 class="bloco-title">A semana <em>da missão</em></h2></div>
-<div class="compara tres"><div class="card olho"><span class="rot">Para entregar</span><h4>Laboratório 13</h4><ul><li>formulário até 14/12, às 16h</li><li>duas tentativas; vale a melhor</li></ul></div><div class="card pergunta"><span class="rot">Aula 18 · 14/12</span><h4>Oficina de revisão</h4><ul><li>um treino no formato da missão, sem nota</li><li>a revisão do que mais travar</li></ul></div><div class="card certo"><span class="rot">Aula 19 · 16/12</span><h4>Missão prática 2</h4><ul><li>do dado bruto ao modelo com medidas</li><li>individual, com consulta, sem IA</li></ul></div></div><p class="bigline">Escrita uma vez, <em>lida em cada recorte.</em></p>
+<div class="compara tres"><div class="card olho"><span class="rot">Para entregar</span><h4>Laboratório 13</h4><ul><li>formulário até 14/12, às 16h</li><li>duas tentativas; vale a melhor</li></ul></div><div class="card pergunta"><span class="rot">Em casa, até 14/12</span><h4>Treino da Missão 2</h4><ul><li>no formato da missão, sem nota</li><li>com a ficha de estudo, passo a passo e com as respostas</li></ul></div><div class="card certo"><span class="rot">Aula 18 · 14/12</span><h4>Missão prática 2</h4><ul><li>do dado bruto ao modelo com medidas</li><li>individual, com consulta, sem IA</li></ul></div></div><p class="bigline">Escrita uma vez, <em>lida em cada recorte.</em></p>
   </div>
 </section>
 
