@@ -129,18 +129,30 @@ table.tab td.n{font-size:18px}
 <section class="hero slide">
   <div class="hero-meta"><span>Aula 20</span><span>·</span><span>Unidade 3 · Inteligência de negócios com Power BI</span></div>
   <h1>Cálculos com filtro: <em>quanto pesa, e o que mudou</em></h1>
-  <p class="hero-lede">Na volta do recesso, as perguntas do prefeito pedem comparação: quanto pesa cada secretaria, o que cresceu de 2024 para 2025, se a população passou a usar o aplicativo. Hoje a medida aprende a mudar o filtro.</p>
+  <p class="hero-lede">Na volta do recesso, primeiro a retomada das medidas, que vocês estudaram em casa na Aula 17. Depois, as perguntas do prefeito pedem comparação: quanto pesa cada secretaria, o que cresceu de 2024 para 2025, se a população passou a usar o aplicativo. Hoje a medida aprende a mudar o filtro.</p>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">01 · O PLANO DE HOJE</div><h2 class="bloco-title">Quatro partes, <em class="orange">nessa ordem</em></h2></div>
-<div class="passo" style="--n:4"><div><b>De volta</b><span>a Missão prática 2</span></div><div><b>A medida muda o filtro</b><span>CALCULATE: tirar, pôr, trocar</span></div><div><b>A demonstração</b><span>as ordens de serviço, mês a mês</span></div><div><b>Laboratório 14</b><span>o que mudou de 2024 para 2025</span></div></div><div class="prose"><p>Na quarta, o painel. Na outra segunda, o Marco 1 do Desafio.</p></div>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">01 · O PLANO DE HOJE</div><h2 class="bloco-title">Cinco partes, <em class="orange">nessa ordem</em></h2></div>
+<div class="passo" style="--n:5"><div><b>De volta</b><span>a Missão prática 2</span></div><div><b>Retomada</b><span>as medidas, com a demonstração da Aula 17</span></div><div><b>A medida muda o filtro</b><span>CALCULATE: tirar, pôr, trocar</span></div><div><b>A demonstração</b><span>as ordens de serviço, mês a mês</span></div><div><b>Laboratório 14</b><span>o que mudou de 2024 para 2025</span></div></div><div class="prose"><p>Na quarta, o painel. Na outra segunda, o Marco 1 do Desafio.</p></div>
   </div>
 </section>
 
 <section class="bloco slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">02 · DE VOLTA</div><h2 class="bloco-title">A Missão prática 2 <em>e o que vem</em></h2></div>
 <div class="compara tres"><div class="card olho"><span class="rot">No Classroom</span><h4>O resultado da missão</h4><ul><li>oito especificações: atingiu ou ainda não</li><li>cada uma com o número esperado</li></ul></div><div class="card pergunta"><span class="rot">Agora</span><h4>As mais difíceis</h4><ul><li>as especificações com mais "ainda não"</li><li>e o caminho até o número certo</li></ul></div><div class="card certo"><span class="rot">Aula 29</span><h4>A repescagem</h4><ul><li>o que ficou "ainda não" pode ser refeito</li><li>numa versão nova da missão</li></ul></div></div><div class="prose"><p>Hoje voltamos à ouvidoria, com o modelo dos Laboratórios 12 e 13.</p></div>
+  </div>
+</section>
+
+<section class="bloco slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RETOMADA · AS MEDIDAS</div><h2 class="bloco-title">A conta que você <em class="orange">escreve uma vez</em></h2></div>
+<p class="mono-eq">Horas por protocolo = DIVIDE([Horas da equipe], [Protocolos])</p><table class="tab"><tr><th>A ideia da Aula 17</th><th>Em uma frase</th></tr><tr><td class="n">A medida</td><td>uma fórmula com nome, criada em Nova medida, que o programa refaz em cada célula</td></tr><tr><td class="n">O contexto</td><td>em cada linha, a medida usa o filtro daquela linha; a linha Total recalcula, e não soma as de cima</td></tr><tr><td class="n">A razão dos totais</td><td>horas ÷ protocolos no total não é a média das razões de cada linha</td></tr><tr><td class="n">As funções</td><td>COUNTROWS, SUM, AVERAGE, MAX, DIVIDE e IF</td></tr></table><div class="prose"><p>Os guias "Anatomia de uma medida" e "A sintaxe do M e do DAX" continuam no Classroom, para consulta.</p></div>
+  </div>
+</section>
+
+<section class="bloco compacta slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RETOMADA · A DEMONSTRAÇÃO</div><h2 class="bloco-title">As ordens de serviço, <em>com medidas</em></h2></div>
+<table class="tab"><tr><th>#</th><th>A medida</th><th>O que aparece</th></tr><tr><td class="n">1</td><td>Custo = SUM(ordens[custo_total])</td><td>R$ 494.606,50</td></tr><tr><td class="n">2</td><td>Ordens = COUNTROWS(ordens)</td><td>280</td></tr><tr><td class="n">3</td><td>Custo por ordem = DIVIDE([Custo], [Ordens])</td><td>R$ 1.766,45</td></tr><tr><td class="n">4</td><td>Custo por m² = DIVIDE([Custo], SUM(unidades[area_m2]))</td><td>total: R$ 26,45; UBS Centro: R$ 10,61</td></tr><tr><td class="n">5</td><td>Alerta = IF([Custo por m²] > 30, "rever", "ok")</td><td>rever em cinco unidades</td></tr></table><p class="fonte">Valores simulados.</p>
   </div>
 </section>
 

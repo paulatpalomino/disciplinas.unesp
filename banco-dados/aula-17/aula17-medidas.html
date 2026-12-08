@@ -127,20 +127,20 @@ table.tab td.n{font-size:18px}
 <header class="topbar"><div class="topbar-left"><span class="topbar-mark">Banco de Dados · CED7651</span><span>Aula 17 · Medidas</span></div><div>UNESP-Araraquara · Administração Pública</div></header>
 
 <section class="hero slide">
-  <div class="hero-meta"><span>Aula 17</span><span>·</span><span>Unidade 3 · Inteligência de negócios com Power BI</span></div>
+  <div class="hero-meta"><span>Aula 17</span><span>·</span><span>Atividade a distância</span></div>
   <h1>Medidas: <em>a conta que você escreve uma vez</em></h1>
-  <p class="hero-lede">Até aqui, o Power BI somava e contava por conta própria. Hoje você escreve as contas da gestão: horas por protocolo, protocolos por mil habitantes, quem está acima da meta. Cada uma é escrita uma vez, e responde em qualquer recorte.</p>
+  <p class="hero-lede">Esta aula não tem encontro presencial, mas tem atividade: você estuda as medidas pelos slides e pelos dois guias, faz o Laboratório 13 e começa o treino da Missão prática 2. Na Aula 20 (04/01), as medidas voltam em sala, com a demonstração.</p>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">01 · O PLANO DE HOJE</div><h2 class="bloco-title">Quatro partes, <em class="orange">nessa ordem</em></h2></div>
-<div class="passo" style="--n:4"><div><b>De volta</b><span>o Laboratório 12</span></div><div><b>A medida e o contexto</b><span>uma fórmula, uma resposta por célula</span></div><div><b>As funções</b><span>a demonstração, com as ordens de serviço</span></div><div><b>Laboratório 13</b><span>as medidas da ouvidoria</span></div></div><div class="prose"><p>É a última habilidade da Missão prática 2. Na segunda-feira, a oficina junta as quatro.</p></div>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">01 · O QUE FAZER NESTA AULA</div><h2 class="bloco-title">Quatro partes, <em class="orange">no seu horário</em></h2></div>
+<div class="passo" style="--n:4"><div><b>Parte 1</b><span>ler estes slides: a medida, o contexto e as funções</span></div><div><b>Parte 2</b><span>ler os guias "Anatomia de uma medida" e "A sintaxe do M e do DAX" (PDF no Classroom), com o Power BI aberto</span></div><div><b>Parte 3</b><span>fazer o Laboratório 13 e responder ao formulário até 14/12, às 16h</span></div><div><b>Parte 4</b><span>fazer o treino da Missão prática 2, em casa, com a ficha de estudo</span></div></div><div class="prose"><p><strong>As medidas não caem na Missão prática 2.</strong> A missão pede só o que vimos até a Aula 16: limpar, juntar, relacionar, o calendário, a Média, a Matriz e a segmentação.</p><p>Travou numa medida do Laboratório 13? Anote a dúvida e traga para a Aula 20: a retomada começa por aí.</p></div>
   </div>
 </section>
 
 <section class="bloco slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">02 · DE VOLTA</div><h2 class="bloco-title">O Laboratório 12: <em>três tropeços previstos</em></h2></div>
-<div class="compara tres"><div class="card pergunta"><span class="rot">Tarefa 4</span><h4>O total repetido</h4><ul><li>4.700 em todos os anos</li><li>o calendário ainda não estava ligado</li></ul></div><div class="card pergunta"><span class="rot">Tarefa 5</span><h4>Abril em primeiro</h4><ul><li>o nome do mês em ordem alfabética</li><li>Classificar por coluna › mes</li></ul></div><div class="card pergunta"><span class="rot">Tarefa 3</span><h4>730 ou 731?</h4><ul><li>2024 tem 29 de fevereiro</li><li>o calendário tem 731 dias</li></ul></div></div><div class="prose"><p>E o cruzamento de três tabelas: a Saúde, na região Norte, em 2025, teve 229 protocolos.</p></div><p class="fonte">Valores simulados.</p>
+<div class="compara tres"><div class="card pergunta"><span class="rot">Tarefa 4</span><h4>O total repetido</h4><ul><li>4.700 em todos os anos</li><li>o calendário ainda não estava ligado</li></ul></div><div class="card pergunta"><span class="rot">Tarefa 5</span><h4>Abril em primeiro</h4><ul><li>o nome do mês em ordem alfabética</li><li>Classificar por coluna › mes</li></ul></div><div class="card pergunta"><span class="rot">Tarefa 3</span><h4>730 ou 731?</h4><ul><li>2024 tem 29 de fevereiro</li><li>o calendário tem 731 dias</li></ul></div></div><div class="prose"><p>E o cruzamento de três tabelas: a Saúde, na região Norte, em 2025, teve 229 protocolos. Se o seu número foi outro, confira a resolução comentada do Laboratório 12, no Classroom.</p></div><p class="fonte">Valores simulados.</p>
   </div>
 </section>
 
@@ -163,53 +163,59 @@ table.tab td.n{font-size:18px}
 
 <section class="bloco slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">05 · ANATOMIA DE UMA MEDIDA</div><h2 class="bloco-title">Nome, sinal de igual, <em>fórmula</em></h2></div>
-<p class="mono-eq">Horas por protocolo = DIVIDE([Horas da equipe], [Protocolos])</p><table class="tab"><tr><th>Parte</th><th>O que é</th></tr><tr><td class="n">Horas por protocolo</td><td>o nome: aparece no painel Dados, com o ícone de calculadora</td></tr><tr><td class="n">DIVIDE( , )</td><td>a função, sempre em inglês; os argumentos são separados por vírgula</td></tr><tr><td class="n">[Horas da equipe]</td><td>outra medida, entre colchetes</td></tr><tr><td class="n">protocolos[horas_equipe]</td><td>uma coluna: o nome da tabela e, entre colchetes, o da coluna</td></tr></table><div class="prose"><p><strong>Onde se cria:</strong> selecione a tabela protocolos no painel Dados e clique em <strong>Nova medida</strong>. No navegador, o botão está no modelo semântico, no modo Edição.</p></div>
+<p class="mono-eq">Horas por protocolo = DIVIDE([Horas da equipe], [Protocolos])</p><table class="tab"><tr><th>Parte</th><th>O que é</th></tr><tr><td class="n">Horas por protocolo</td><td>o nome: aparece no painel Dados, com o ícone de calculadora</td></tr><tr><td class="n">DIVIDE( , )</td><td>a função, sempre em inglês; os argumentos são separados por vírgula</td></tr><tr><td class="n">[Horas da equipe]</td><td>outra medida, entre colchetes</td></tr><tr><td class="n">protocolos[horas_equipe]</td><td>uma coluna: o nome da tabela e, entre colchetes, o da coluna</td></tr></table><div class="prose"><p><strong>Onde se cria:</strong> selecione a tabela protocolos no painel Dados e clique em <strong>Nova medida</strong>. No navegador, o botão está no modelo semântico, no modo Edição. O guia "Anatomia de uma medida" mostra cada parte com mais exemplos.</p></div>
   </div>
 </section>
 
 <section class="bloco compacta slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">06 · AS FUNÇÕES DE HOJE</div><h2 class="bloco-title">Você já conhece <em>quase todas</em></h2></div>
-<table class="tab"><tr><th>No Power BI</th><th>O que faz</th><th>Na planilha, era</th></tr><tr><td class="n">COUNTROWS(tabela)</td><td>conta as linhas</td><td>a Contagem, no resumo do Power BI</td></tr><tr><td class="n">SUM(tabela[coluna])</td><td>soma a coluna</td><td>SOMA</td></tr><tr><td class="n">AVERAGE(tabela[coluna])</td><td>média, sem contar os vazios</td><td>MÉDIA</td></tr><tr><td class="n">MAX(tabela[coluna])</td><td>o maior valor</td><td>MÁXIMO</td></tr><tr><td class="n">DIVIDE(a, b)</td><td>a ÷ b, com vazio quando b é zero</td><td>a divisão com /, mas sem o erro quando b é zero</td></tr><tr><td class="n">IF(condição, sim, não)</td><td>uma de duas respostas</td><td>SE</td></tr></table><p class="fonte">Por padrão, o Power BI usa a vírgula para separar os argumentos e o ponto nos decimais, mesmo em português. Hoje nenhuma fórmula precisa de decimal.</p>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">06 · AS FUNÇÕES DESTA AULA</div><h2 class="bloco-title">Você já conhece <em>quase todas</em></h2></div>
+<table class="tab"><tr><th>No Power BI</th><th>O que faz</th><th>Na planilha, era</th></tr><tr><td class="n">COUNTROWS(tabela)</td><td>conta as linhas</td><td>a Contagem, no resumo do Power BI</td></tr><tr><td class="n">SUM(tabela[coluna])</td><td>soma a coluna</td><td>SOMA</td></tr><tr><td class="n">AVERAGE(tabela[coluna])</td><td>média, sem contar os vazios</td><td>MÉDIA</td></tr><tr><td class="n">MAX(tabela[coluna])</td><td>o maior valor</td><td>MÁXIMO</td></tr><tr><td class="n">DIVIDE(a, b)</td><td>a ÷ b, com vazio quando b é zero</td><td>a divisão com /, mas sem o erro quando b é zero</td></tr><tr><td class="n">IF(condição, sim, não)</td><td>uma de duas respostas</td><td>SE</td></tr></table><p class="fonte">Por padrão, o Power BI usa a vírgula para separar os argumentos e o ponto nos decimais, mesmo em português. Nenhuma fórmula desta aula precisa de decimal.</p>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA VOTAR</div><h2 class="bloco-title">Quantas <em class="orange">fórmulas</em>?</h2></div>
-<div class="ct"><span class="rot">Pergunta 1</span>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA RESPONDER</div><h2 class="bloco-title">Quantas <em class="orange">fórmulas</em>?</h2></div>
+<div class="ct"><span class="rot">Pergunta 1 · responda antes de avançar</span>
     <p class="pergunta-ct">Uma tabela por secretaria mostra a medida Protocolos: 737 na Saúde, 598 em Obras, e assim por diante, com a linha Total. Quantas fórmulas foram escritas?</p>
     <ol><li>seis, uma por secretaria</li><li>sete, com a do total</li><li>uma</li><li>nenhuma: os números vêm do arquivo</li></ol></div>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">07 · MEDIDA OU COLUNA?</div><h2 class="bloco-title">Uma regra <em>para decidir</em></h2></div>
-<div class="compara tres"><div class="card olho"><span class="rot">Coluna (Aula 15)</span><h4>A resposta é de cada linha</h4><ul><li>calculada uma vez, ao carregar</li><li>guarda um valor por protocolo</li><li>exemplo: no prazo ou fora do prazo</li></ul></div><div class="card pergunta"><span class="rot">Medida (hoje)</span><h4>A resposta é de um grupo</h4><ul><li>calculada na hora, com os filtros</li><li>não ocupa linha na tabela</li><li>exemplo: horas por protocolo, por mil habitantes</li></ul></div><div class="card certo"><span class="rot">Na dúvida</span><h4>Pergunte</h4><ul><li>essa resposta é de um protocolo?</li><li>ou de um conjunto de protocolos?</li></ul></div></div>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RESPOSTA DA PERGUNTA 1</div><h2 class="bloco-title">A resposta é uma: a mesma fórmula, <em>recalculada em cada linha</em></h2></div>
+<div class="prose"><p>A medida é escrita uma vez. Em cada linha da tabela, o Power BI refaz a conta com o filtro daquela linha: na linha da Saúde, só os protocolos da Saúde. Isso é o contexto.</p><p>A linha Total também é a mesma fórmula, sem o filtro de secretaria. Por isso ela recalcula, e não soma as linhas de cima.</p></div>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA VOTAR</div><h2 class="bloco-title">Qual <em class="orange">média</em>?</h2></div>
-<div class="ct"><span class="rot">Pergunta 2 · anote, discuta em dupla, anote de novo</span>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">07 · MEDIDA OU COLUNA?</div><h2 class="bloco-title">Uma regra <em>para decidir</em></h2></div>
+<div class="compara tres"><div class="card olho"><span class="rot">Coluna (Aula 15)</span><h4>A resposta é de cada linha</h4><ul><li>calculada uma vez, ao carregar</li><li>guarda um valor por protocolo</li><li>exemplo: no prazo ou fora do prazo</li></ul></div><div class="card pergunta"><span class="rot">Medida (esta aula)</span><h4>A resposta é de um grupo</h4><ul><li>calculada na hora, com os filtros</li><li>não ocupa linha na tabela</li><li>exemplo: horas por protocolo, por mil habitantes</li></ul></div><div class="card certo"><span class="rot">Na dúvida</span><h4>Pergunte</h4><ul><li>essa resposta é de um protocolo?</li><li>ou de um conjunto de protocolos?</li></ul></div></div>
+  </div>
+</section>
+
+<section class="bloco slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA RESPONDER</div><h2 class="bloco-title">Qual <em class="orange">média</em>?</h2></div>
+<div class="ct"><span class="rot">Pergunta 2 · responda antes de avançar</span>
     <p class="pergunta-ct">A medida Horas por protocolo mostra 2,66 na Saúde, 2,76 em Obras e mais quatro valores. A média das seis linhas dá 2,72; a linha Total mostra 2,70. Qual número responde: quantas horas, em média, cada protocolo de 2025 consumiu?</p>
     <ol><li>2,70</li><li>2,72</li><li>os dois: a diferença é só de arredondamento</li><li>nenhum: falta a soma das horas</li></ol></div>
   </div>
 </section>
 
-<section class="bloco compacta slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">08 · A DEMONSTRAÇÃO</div><h2 class="bloco-title">As ordens de serviço, <em>com medidas</em></h2></div>
-<table class="tab"><tr><th>#</th><th>A medida</th><th>O que aparece</th></tr><tr><td class="n">1</td><td>Custo = SUM(ordens[custo_total])</td><td>R$ 494.606,50</td></tr><tr><td class="n">2</td><td>Ordens = COUNTROWS(ordens)</td><td>280</td></tr><tr><td class="n">3</td><td>Custo por ordem = DIVIDE([Custo], [Ordens])</td><td>R$ 1.766,45</td></tr><tr><td class="n">4</td><td>Custo por m² = DIVIDE([Custo], SUM(unidades[area_m2]))</td><td>total: R$ 26,45; UBS Centro: R$ 10,61, o número da Aula 12</td></tr><tr><td class="n">5</td><td>Alerta = IF([Custo por m²] > 30, "rever", "ok")</td><td>rever em cinco unidades</td></tr><tr><td class="n">6</td><td>Ordens por unidade = DIVIDE([Ordens], COUNTROWS(unidades))</td><td>total: 21,5; as 13 unidades contam, mesmo a que não teve ordem</td></tr></table><p class="fonte">Valores simulados.</p>
+<section class="bloco slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RESPOSTA DA PERGUNTA 2</div><h2 class="bloco-title">2,70: <em>o valor da linha Total</em></h2></div>
+<div class="prose"><p>A linha Total divide todas as horas por todos os protocolos: é a resposta para a pergunta "quanto cada protocolo consumiu".</p><p>A média das seis linhas, 2,72, dá o mesmo peso à secretaria com poucos protocolos e à que tem muitos. Não é arredondamento: é outra conta, que responde outra pergunta.</p></div>
   </div>
 </section>
 
 <section class="bloco compacta slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">09 · LABORATÓRIO 13</div><h2 class="bloco-title">As medidas <em class="orange">da ouvidoria</em></h2></div>
-<table class="tab"><tr><th>Tarefa</th><th>O que fazer</th><th>O que você informa no formulário</th></tr><tr><td class="n">1</td><td>Abrir o arquivo do Laboratório 12, ou remontar o modelo</td><td></td></tr><tr><td class="n">2</td><td>Criar Protocolos, Horas da equipe e Dias médios</td><td>os protocolos de 2025</td></tr><tr><td class="n">3</td><td>Criar Horas por protocolo</td><td>o valor da linha Total</td></tr><tr><td class="n">4</td><td>Criar a taxa por mil habitantes</td><td>o bairro com a maior taxa e a taxa da cidade</td></tr><tr><td class="n">5</td><td>Criar a Situação da meta, com IF</td><td>quem passa da meta em 2025 e em 2024</td></tr><tr><td class="n">6</td><td>Ler para a gestão</td><td></td></tr></table><div class="prose"><p>O roteiro e o arquivo ouvidoria-modelo.xlsx estão no Classroom. <strong>Prazo do formulário: 14/12, às 16h (início da Aula 18 do integral), nas duas turmas.</strong></p></div><p class="fonte">Valores simulados.</p>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">08 · LABORATÓRIO 13</div><h2 class="bloco-title">As medidas <em class="orange">da ouvidoria</em></h2></div>
+<table class="tab"><tr><th>Tarefa</th><th>O que fazer</th><th>O que você informa no formulário</th></tr><tr><td class="n">1</td><td>Abrir o arquivo do Laboratório 12, ou remontar o modelo</td><td></td></tr><tr><td class="n">2</td><td>Criar Protocolos, Horas da equipe e Dias médios</td><td>os protocolos de 2025</td></tr><tr><td class="n">3</td><td>Criar Horas por protocolo</td><td>o valor da linha Total</td></tr><tr><td class="n">4</td><td>Criar a taxa por mil habitantes</td><td>o bairro com a maior taxa e a taxa da cidade</td></tr><tr><td class="n">5</td><td>Criar a Situação da meta, com IF</td><td>quem passa da meta em 2025 e em 2024</td></tr><tr><td class="n">6</td><td>Ler para a gestão</td><td></td></tr></table><div class="prose"><p>O roteiro e o arquivo ouvidoria-modelo.xlsx estão no Classroom. As fórmulas das medidas também, para copiar. <strong>Prazo do formulário: 14/12, às 16h (início da Aula 18 do integral), nas duas turmas.</strong></p></div><p class="fonte">Valores simulados.</p>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">10 · ATÉ SEGUNDA-FEIRA</div><h2 class="bloco-title">A semana <em>da missão</em></h2></div>
-<div class="compara tres"><div class="card olho"><span class="rot">Para entregar</span><h4>Laboratório 13</h4><ul><li>formulário até 14/12, às 16h</li><li>duas tentativas; vale a melhor</li></ul></div><div class="card pergunta"><span class="rot">Em casa, até 14/12</span><h4>Treino da Missão 2</h4><ul><li>no formato da missão, sem nota</li><li>com a ficha de estudo, passo a passo e com as respostas</li></ul></div><div class="card certo"><span class="rot">Aula 18 · 14/12</span><h4>Missão prática 2</h4><ul><li>do dado bruto ao modelo com medidas</li><li>individual, com consulta, sem IA</li></ul></div></div><p class="bigline">Escrita uma vez, <em>lida em cada recorte.</em></p>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">09 · ATÉ SEGUNDA-FEIRA</div><h2 class="bloco-title">A semana <em>da missão</em></h2></div>
+<div class="compara tres"><div class="card olho"><span class="rot">Para entregar</span><h4>Laboratório 13</h4><ul><li>formulário até 14/12, às 16h</li><li>duas tentativas; vale a melhor</li></ul></div><div class="card pergunta"><span class="rot">Em casa, até 14/12</span><h4>Treino da Missão 2</h4><ul><li>no formato da missão, sem nota</li><li>com a ficha de estudo, passo a passo e com as respostas</li></ul></div><div class="card certo"><span class="rot">Aula 18 · 14/12</span><h4>Missão prática 2</h4><ul><li>do dado bruto ao modelo, sem medidas</li><li>individual, com consulta, sem IA</li></ul></div></div><div class="prose"><p><strong>As medidas voltam na Aula 20 (04/01),</strong> com a demonstração em sala, antes dos cálculos com filtro.</p></div><p class="bigline">Escrita uma vez, <em>lida em cada recorte.</em></p>
   </div>
 </section>
 

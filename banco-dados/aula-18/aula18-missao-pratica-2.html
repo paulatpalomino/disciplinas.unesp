@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Missão prática 2: do dado bruto ao modelo com medidas - Aula 18 - Banco de Dados</title>
+<title>Missão prática 2: do dado bruto ao modelo - Aula 18 - Banco de Dados</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -128,7 +128,7 @@ table.tab td.n{font-size:18px}
 
 <section class="hero slide">
   <div class="hero-meta"><span>Aula 18</span><span>·</span><span>Unidade 3 · Inteligência de negócios com Power BI</span></div>
-  <h1>Missão prática 2: <em>do dado bruto ao modelo com medidas</em></h1>
+  <h1>Missão prática 2: <em>do dado bruto ao modelo</em></h1>
   <p class="hero-lede">Hoje é a Missão prática 2: mostrar o que você já faz no Power BI, com os mesmos passos do treino e outra base de dados. Na quarta-feira, o Desafio de Dados começa, no Classroom.</p>
 </section>
 
@@ -151,8 +151,8 @@ table.tab td.n{font-size:18px}
 </section>
 
 <section class="bloco compacta slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">04 · AS OITO ESPECIFICAÇÕES</div><h2 class="bloco-title">Do dado bruto <em class="orange">ao modelo com medidas</em></h2></div>
-<table class="tab"><tr><th>Nº</th><th>O que fazer</th><th>O que você informa no formulário</th></tr><tr><td class="n">A · 1</td><td>Limpar o 1º semestre</td><td>um combustível, no 1º semestre</td></tr><tr><td class="n">A · 2</td><td>Juntar os dois semestres</td><td>os litros do ano</td></tr><tr><td class="n">B · 3</td><td>Trazer o tanque e marcar o que passou dele</td><td>quantos ficaram acima</td></tr><tr><td class="n">B · 4</td><td>Ligar os abastecimentos aos veículos</td><td>o valor de uma secretaria</td></tr><tr><td class="n">B · 5</td><td>Criar e ligar o calendário</td><td>o valor de um mês</td></tr><tr><td class="n">B · 6</td><td>Uma medida que divide dois totais</td><td>o preço do litro de um combustível</td></tr><tr><td class="n">B · 7</td><td>Uma medida com o denominador na dimensão</td><td>os litros por veículo de uma secretaria</td></tr><tr><td class="n">B · 8</td><td>Uma medida com IF e um filtro</td><td>os meses de uma secretaria acima do teto</td></tr></table><div class="prose"><p>Dois blocos independentes: A, a base do ano; B, o painel do 2º semestre, só com a tabela do 2º semestre. Travou no A? Passe para o B.</p></div><p class="fonte">Valores simulados.</p>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">04 · AS OITO ESPECIFICAÇÕES</div><h2 class="bloco-title">Do dado bruto <em class="orange">ao painel</em></h2></div>
+<table class="tab"><tr><th>Nº</th><th>O que fazer</th><th>O que você informa no formulário</th></tr><tr><td class="n">A · 1</td><td>Limpar o 1º semestre</td><td>um combustível, no 1º semestre</td></tr><tr><td class="n">A · 2</td><td>Juntar os dois semestres</td><td>os litros do ano</td></tr><tr><td class="n">B · 3</td><td>Trazer o tanque e marcar o que passou dele</td><td>quantos ficaram acima</td></tr><tr><td class="n">B · 4</td><td>Ligar os abastecimentos aos veículos</td><td>o valor de uma secretaria</td></tr><tr><td class="n">B · 5</td><td>Criar e ligar o calendário</td><td>o valor de um mês</td></tr><tr><td class="n">B · 6</td><td>Trocar o resumo para Média</td><td>os litros por abastecimento de um combustível</td></tr><tr><td class="n">B · 7</td><td>Cruzar secretarias e combustíveis numa Matriz</td><td>o gasto de uma secretaria com um combustível</td></tr><tr><td class="n">B · 8</td><td>Filtrar com a segmentação e comparar com o teto</td><td>os meses de uma secretaria acima do teto</td></tr></table><div class="prose"><p>Dois blocos independentes: A, a base do ano; B, o painel do 2º semestre, só com a tabela do 2º semestre. Travou no A? Passe para o B.</p></div><p class="fonte">Valores simulados.</p>
   </div>
 </section>
 
@@ -164,7 +164,7 @@ table.tab td.n{font-size:18px}
 
 <section class="bloco slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">06 · O CAMINHO EM UMA TELA</div><h2 class="bloco-title">Do dado bruto <em class="orange">à pergunta respondida</em></h2></div>
-<table class="tab"><tr><th>Etapa</th><th>O que garante</th><th>Aula</th></tr><tr><td class="n">Limpar</td><td>que cada registro conta uma vez, com o tipo e a grafia certos</td><td>14</td></tr><tr><td class="n">Combinar</td><td>que os pedaços viram uma tabela só, sem perder nada no caminho</td><td>15</td></tr><tr><td class="n">Relacionar</td><td>que o filtro de uma dimensão chega aos fatos</td><td>16</td></tr><tr><td class="n">Medir</td><td>que a conta é feita no contexto certo, linha a linha e no total</td><td>17</td></tr><tr><td class="n">Calcular com filtro e mostrar</td><td>comparações no tempo, percentuais e o painel</td><td>20 e 21</td></tr></table><div class="prose"><p>Cada etapa fica <strong>registrada</strong>: as etapas do Power Query, as relações e as fórmulas das medidas. Quem abre o arquivo consegue conferir o caminho, e não só o resultado.</p></div>
+<table class="tab"><tr><th>Etapa</th><th>O que garante</th><th>Aula</th></tr><tr><td class="n">Limpar</td><td>que cada registro conta uma vez, com o tipo e a grafia certos</td><td>14</td></tr><tr><td class="n">Combinar</td><td>que os pedaços viram uma tabela só, sem perder nada no caminho</td><td>15</td></tr><tr><td class="n">Relacionar</td><td>que o filtro de uma dimensão chega aos fatos</td><td>16</td></tr><tr><td class="n">Resumir e cruzar</td><td>que a pergunta é lida no recorte certo: a soma, a média, a matriz, o filtro</td><td>13 a 16</td></tr><tr><td class="n">Medir</td><td>que a conta é feita no contexto certo, linha a linha e no total</td><td>17, em casa, e 20</td></tr><tr><td class="n">Calcular com filtro e mostrar</td><td>comparações no tempo, percentuais e o painel</td><td>20 e 21</td></tr></table><div class="prose"><p>Cada etapa fica <strong>registrada</strong>: as etapas do Power Query, as relações e o calendário. Quem abre o arquivo consegue conferir o caminho, e não só o resultado.</p></div>
   </div>
 </section>
 
@@ -184,7 +184,7 @@ table.tab td.n{font-size:18px}
 
 <section class="bloco slide">
   <div class="inner"><div class="bloco-head"><div class="bloco-num">08 · O QUE VEM</div><h2 class="bloco-title">Até a volta, <em>em janeiro</em></h2></div>
-<table class="tab"><tr><th>Quando</th><th>O que acontece</th></tr><tr><td class="n">Aula 19 · 16/12 (quarta)</td><td>No Classroom: o lançamento do Desafio de Dados</td></tr><tr><td class="n">Antes da Aula 20</td><td>O resultado da Missão prática 2 sai no Classroom</td></tr><tr><td class="n">21/12 a 03/01</td><td>Sem aula: interrupção de fim de ano</td></tr><tr><td class="n">Aula 20 · 04/01 (segunda)</td><td>Cálculos com filtro, comparações no tempo e percentuais · Laboratório 14</td></tr><tr><td class="n">Aula 21 · 06/01 (quarta)</td><td>Visualização que decide: o painel · Checagem 8 e Laboratório 15</td></tr><tr><td class="n">Aula 22 · 11/01 (segunda)</td><td>Dados abertos e o <strong>Marco 1</strong> do Desafio: tragam a pergunta</td></tr></table><p class="bigline">A missão mostrou o caminho. <em>O Desafio é fazer o caminho com uma pergunta sua.</em></p>
+<table class="tab"><tr><th>Quando</th><th>O que acontece</th></tr><tr><td class="n">Aula 19 · 16/12 (quarta)</td><td>No Classroom: o lançamento do Desafio de Dados</td></tr><tr><td class="n">Antes da Aula 20</td><td>O resultado da Missão prática 2 sai no Classroom</td></tr><tr><td class="n">21/12 a 03/01</td><td>Sem aula: interrupção de fim de ano</td></tr><tr><td class="n">Aula 20 · 04/01 (segunda)</td><td>Retomada das medidas · cálculos com filtro · Laboratório 14</td></tr><tr><td class="n">Aula 21 · 06/01 (quarta)</td><td>Visualização que decide: o painel · Checagem 8 e Laboratório 15</td></tr><tr><td class="n">Aula 22 · 11/01 (segunda)</td><td>Dados abertos e o <strong>Marco 1</strong> do Desafio: tragam a pergunta</td></tr></table><p class="bigline">A missão mostrou o caminho. <em>O Desafio é fazer o caminho com uma pergunta sua.</em></p>
   </div>
 </section>
 

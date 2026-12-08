@@ -127,19 +127,19 @@ table.tab td.n{font-size:18px}
 <header class="topbar"><div class="topbar-left"><span class="topbar-mark">Matemática II · CED7724</span><span>Aula 16 · Integrais impróprias</span></div><div>UNESP-Araraquara · Administração Pública</div></header>
 
 <section class="hero slide">
-  <div class="hero-meta"><span>Aula 16</span><span>·</span><span>Unidade 2 · Quanto se acumulou</span></div>
+  <div class="hero-meta"><span>Aula 16</span><span>·</span><span>Atividade a distância</span></div>
   <h1>Horizontes longos: <em>quando o período não tem fim</em></h1>
-  <p class="hero-lede">Até aqui, todo total tinha começo e fim. Algumas perguntas de gestão não têm data para acabar: quanto uma área contaminada ainda vai liberar, ao todo? Quanto soma um custo que não para? Hoje: as integrais impróprias.</p>
+  <p class="hero-lede">Esta aula não tem encontro presencial, mas tem atividade: você estuda as integrais impróprias pelos slides e pela ficha de estudo, e responde à Checagem 9. Algumas perguntas de gestão não têm data para acabar: quanto uma área contaminada ainda vai liberar, ao todo? Quanto soma um custo que não para?</p>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">01 · O PLANO DE HOJE</div><h2 class="bloco-title">Cinco partes, <em class="orange">nessa ordem</em></h2></div>
-<div class="passo" style="--n:5"><div><b>Tentem antes</b><span>um ritmo que cai, em dupla</span></div><div><b>O total sem data</b><span>o acumulado quando T cresce sem parar</span></div><div><b>Converge ou diverge</b><span>cair até zero não basta</span></div><div><b>Amanhã</b><span>a Missão 4, a repescagem e a Parte 1</span></div><div><b>Oficina da Missão 4</b><span>em dupla, até o fim da aula</span></div></div><div class="prose"><p>A Checagem 8 fecha hoje. Amanhã, na Aula 17, fecha o bloco do cálculo.</p></div>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">01 · O QUE FAZER NESTA AULA</div><h2 class="bloco-title">Três partes, <em class="orange">no seu horário</em></h2></div>
+<div class="passo" style="--n:3"><div><b>Parte 1</b><span>ler estes slides, com as duas animações, e responder às perguntas antes de avançar</span></div><div><b>Parte 2</b><span>ler a ficha de estudo "Integrais impróprias" (PDF no Classroom) e fazer o treino dela</span></div><div><b>Parte 3</b><span>responder à Checagem 9, no Classroom, até 18/12, às 23h59</span></div></div><div class="prose"><p>A nota da checagem é pela entrega: quem envia recebe a nota inteira. Responda com o que você sabe: os seus erros mostram o que explicar de novo.</p><p><strong>As integrais impróprias não caem na Missão 4 nem no Miniteste 4</strong> (Aula 18, 17/12). Elas ficam para o seu estudo e para o projeto.</p></div>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">02 · TENTEM ANTES</div><h2 class="bloco-title">Agora, <em class="orange">em dupla</em></h2></div>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">02 · TENTE ANTES</div><h2 class="bloco-title">Antes de ler, <em class="orange">tente</em></h2></div>
 <div class="prose"><p>Um lixão foi desativado e ainda libera chorume, que precisa ser tratado. O ritmo cai a cada ano: c(t) = 40 · e<sup>−0,2t</sup>, em mil litros por ano (t em anos, desde o fechamento).</p><p><strong>a)</strong> A primitiva de 40 · e<sup>−0,2t</sup> é −200 · e<sup>−0,2t</sup>. Quanto chorume sai em 5 anos? E em 10? E em 20? Use e<sup>−1</sup> ≈ 0,3679, e<sup>−2</sup> ≈ 0,1353 e e<sup>−4</sup> ≈ 0,0183.</p><p><strong>b)</strong> O ritmo nunca chega exatamente a zero. Então o total, somando todos os anos futuros, é infinito?</p></div><p class="fonte">Valores simulados.</p>
   </div>
 </section>
@@ -168,10 +168,16 @@ table.tab td.n{font-size:18px}
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA VOTAR</div><h2 class="bloco-title">O primeiro <em class="orange">total para sempre</em></h2></div>
-<div class="ct"><span class="rot">Pergunta 1</span>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA RESPONDER</div><h2 class="bloco-title">O primeiro <em class="orange">total para sempre</em></h2></div>
+<div class="ct"><span class="rot">Pergunta 1 · responda antes de avançar</span>
     <p class="pergunta-ct">Quanto vale ∫<sub>0</sub><sup>∞</sup> 6 · e<sup>−3t</sup> dt?</p>
     <ol><li>18</li><li>infinito, porque o período não tem fim</li><li>2</li><li>0</li></ol></div>
+  </div>
+</section>
+
+<section class="bloco slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RESPOSTA DA PERGUNTA 1</div><h2 class="bloco-title">A resposta é 2: <em>6 ÷ 3</em></h2></div>
+<div class="prose"><p>Pela regra da exponencial, o total para sempre é o ritmo inicial dividido pela velocidade da queda: c ÷ k = 6 ÷ 3.</p><p>18 multiplicou em vez de dividir. O período não tem fim, mas o total é um número: o termo com e vai a zero. E zero é o que acontece com o ritmo, e não com o total.</p></div>
   </div>
 </section>
 
@@ -193,30 +199,36 @@ table.tab td.n{font-size:18px}
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA VOTAR</div><h2 class="bloco-title">Qual tem <em class="orange">total finito</em>?</h2></div>
-<div class="ct"><span class="rot">Pergunta 2</span>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA RESPONDER</div><h2 class="bloco-title">Qual tem <em class="orange">total finito</em>?</h2></div>
+<div class="ct"><span class="rot">Pergunta 2 · responda antes de avançar</span>
     <p class="pergunta-ct">Somando do mês 1 para sempre, qual destes ritmos tem um total finito?</p>
     <ol><li>50 ÷ t²</li><li>50 ÷ t</li><li>50 por mês, constante</li><li>50 + 1 ÷ t</li></ol></div>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA VOTAR</div><h2 class="bloco-title">O que o ritmo <em class="orange">garante</em>?</h2></div>
-<div class="ct"><span class="rot">Pergunta 3 · anote, discuta em dupla, anote de novo</span>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RESPOSTA DA PERGUNTA 2</div><h2 class="bloco-title">A resposta é 50 ÷ t²: <em>o único que converge</em></h2></div>
+<div class="prose"><p>O acumulado de 50 ÷ t², a partir de t = 1, é 50 − 50 ÷ T: quando T cresce, ele se aproxima de 50.</p><p>50 ÷ t também cai até perto de zero, mas devagar demais: o acumulado é 50 · ln T, que cresce sem parar. O ritmo constante e o 50 + 1 ÷ t não caem a zero: também divergem.</p></div>
+  </div>
+</section>
+
+<section class="bloco slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">PARA RESPONDER</div><h2 class="bloco-title">O que o ritmo <em class="orange">garante</em>?</h2></div>
+<div class="ct"><span class="rot">Pergunta 3 · responda antes de avançar</span>
     <p class="pergunta-ct">O ritmo de um gasto cai a cada ano e se aproxima de zero. Somando todos os anos, para sempre, o gasto total:</p>
     <ol><li>é sempre um número finito.</li><li>é zero, porque o ritmo chega a zero.</li><li>é sempre infinito, porque o tempo não acaba.</li><li>pode ser finito ou infinito: depende de quão depressa o ritmo cai.</li></ol></div>
   </div>
 </section>
 
 <section class="bloco slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">08 · AMANHÃ, NA AULA 17</div><h2 class="bloco-title">O cálculo <em>fecha</em></h2></div>
-<div class="compara tres"><div class="card olho"><span class="rot">Missão 4</span><h4>Em trio</h4><ul><li>pedidos, equipe e fundo: acumulado, teto, média, saldo e horizonte longo</li><li>a mesma regra das outras missões</li></ul></div><div class="card pergunta"><span class="rot">Miniteste 4</span><h4>Duas partes</h4><ul><li>parte 1, para todos: o objetivo 6</li><li>parte 2: nova chance dos objetivos 1 a 5, para quem ainda não atingiu</li></ul></div><div class="card certo"><span class="rot">Projeto</span><h4>A Parte 1</h4><ul><li>entrega amanhã, no Classroom, até as 23h59</li><li>a planilha e uma página de nota técnica</li></ul></div></div><div class="prose"><p>No Classroom: a <strong>ficha de revisão dos objetivos 1 a 6</strong>. Comparem as cópias das respostas dos Minitestes 1 e 3, no seu e-mail, com os gabaritos comentados. A Checagem 8 fecha hoje.</p></div><p class="bigline">Se o ritmo cai depressa, o total tem teto. <em>Se não cai, nenhuma reserva cobre.</em></p>
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">RESPOSTA DA PERGUNTA 3</div><h2 class="bloco-title">A resposta: pode ser finito ou infinito: depende de quão depressa o ritmo cai</h2></div>
+<div class="prose"><p>Cair até zero não basta. A exponencial que cai e o c ÷ t² convergem; o c ÷ t, que também vai a zero, diverge.</p><p>Para o gestor: antes de prometer uma reserva única para um custo sem prazo, é preciso saber quão depressa o ritmo cai.</p></div>
   </div>
 </section>
 
-<section class="bloco compacta slide">
-  <div class="inner"><div class="bloco-head"><div class="bloco-num">09 · OFICINA DA MISSÃO 4</div><h2 class="bloco-title">Caixas d'água, <em class="orange">como a missão</em></h2></div>
-<table class="tab"><tr><th>O que se sabe</th><th>Valor</th></tr><tr><td class="n">Ritmo dos pedidos</td><td>p(t) = 50 · e<sup>−0,5t</sup>, em pedidos por semana (t em semanas)</td></tr><tr><td class="n">Teto da equipe</td><td>80 instalações, sem contratar reforço</td></tr><tr><td class="n">O fundo</td><td>receita r(t) = 8 + 2t e despesa d(t) = 20, em mil reais por semana</td></tr><tr><td class="n">Para ajudar</td><td>e<sup>−2</sup> ≈ 0,1353 · ln 5 ≈ 1,609</td></tr></table><table class="tab"><tr><th></th><th>Item</th></tr><tr><td class="n">1</td><td>O acumulado P(T); os pedidos nas 4 primeiras semanas; o total para sempre; a parte do total</td></tr><tr><td class="n">2</td><td>Quando o acumulado chega ao teto de 80; o ritmo médio nas 4 primeiras semanas</td></tr><tr><td class="n">3</td><td>Quando a receita alcança a despesa; s(t) e S(T); o pior saldo; quando volta a zero</td></tr><tr><td class="n">4 · 5</td><td>Uma recomendação para a prefeitura · um custo sem prazo para acabar</td></tr></table><p class="fonte">No caderno, em dupla. Garantam em sala os itens 1, 2a e 3. A lista completa está no Classroom; o que faltar, terminem em casa: as respostas saem no Classroom, em PDF. Valores simulados.</p>
+<section class="bloco slide">
+  <div class="inner"><div class="bloco-head"><div class="bloco-num">08 · OS PRÓXIMOS DIAS</div><h2 class="bloco-title">O que vem <em>agora</em></h2></div>
+<div class="compara tres"><div class="card olho"><span class="rot">Aula 17 · 11/12 (sexta)</span><h4>Oficina da Missão 4</h4><ul><li>no Classroom, com as respostas comentadas</li><li>a lista e a ficha de revisão dos objetivos 1 a 6</li></ul></div><div class="card pergunta"><span class="rot">Até 18/12</span><h4>Checagem 9 e Parte 1</h4><ul><li>Checagem 9: até 18/12, às 23h59</li><li>Parte 1 do projeto: no Classroom, até 18/12</li></ul></div><div class="card certo"><span class="rot">Aula 18 · 17/12 (quinta)</span><h4>Missão 4 e Miniteste 4</h4><ul><li>em sala, como as outras missões</li><li>sem integrais impróprias</li></ul></div></div><p class="bigline">Se o ritmo cai depressa, o total tem teto. <em>Se não cai, nenhuma reserva cobre.</em></p>
   </div>
 </section>
 
